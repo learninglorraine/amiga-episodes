@@ -64,7 +64,7 @@ Change `COUNT` at the top of the source for a different count.
 
 ## How these programs were made
 
-I am learning in public, so here is how it went. I work with an AI assistant (Claude) for research and code. The Amiga program came out of that work, and I stepped through every line in the debugger until I understood it. The ST version was written by Claude from the Amiga one. The ST programs on the disk image were assembled by hand and checked with a disassembler; if you assemble `count_st.s` yourself, the result should behave the same. All times were measured on the real machines.
+I am learning in public, so here is how it went. I work with an AI assistant (Claude) for research and code. The Amiga program came out of that research, but I coded it myself, and I stepped through every line in the debugger until I understood it 100%. The ST version was written by Claude from the Amiga one. The ST programs on the disk image were assembled by hand and checked with a disassembler; if you assemble `count_st.s` yourself, the result should behave the same. All times were measured on the real machines.
 
 ## Sources
 
