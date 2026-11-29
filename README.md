@@ -10,4 +10,3 @@ Each episode with code has its own folder:
 
 I am learning in public. Found a mistake? Tell me in the comments of the video or open an issue here.
 
-Website: [learninglorraine.com](https://learninglorraine.com)
